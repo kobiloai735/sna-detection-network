@@ -1,0 +1,70 @@
+{
+ "powerlaw": {
+  "All": {
+   "n": 2842,
+   "alpha": 1.68,
+   "sigma": 0.017,
+   "xmin": 4,
+   "tail": 1672,
+   "R_lognormal": -5.41,
+   "p_lognormal": 6.206802903405076e-08,
+   "R_exp": 16.65,
+   "p_exp": 3.179701268133493e-62
+  },
+  "Americas": {
+   "n": 885,
+   "alpha": 1.67,
+   "sigma": 0.029,
+   "xmin": 4,
+   "tail": 540,
+   "R_lognormal": -3.94,
+   "p_lognormal": 8.057894250853048e-05,
+   "R_exp": 7.55,
+   "p_exp": 4.371754070550086e-14
+  },
+  "EMEA": {
+   "n": 1165,
+   "alpha": 1.77,
+   "sigma": 0.031,
+   "xmin": 5,
+   "tail": 614,
+   "R_lognormal": -2.99,
+   "p_lognormal": 0.002800126856296396,
+   "R_exp": 10.66,
+   "p_exp": 1.5306887308687051e-26
+  },
+  "APAC": {
+   "n": 792,
+   "alpha": 1.64,
+   "sigma": 0.028,
+   "xmin": 3,
+   "tail": 544,
+   "R_lognormal": -1.62,
+   "p_lognormal": 0.10554314355687265,
+   "R_exp": 13.99,
+   "p_exp": 1.7709273803024743e-44
+  }
+ },
+ "group_network": {
+  "sizes": {
+   "Azure-Sentinel|Americas": 393,
+   "Azure-Sentinel|EMEA": 452,
+   "Azure-Sentinel|APAC": 284,
+   "sigma|EMEA": 198,
+   "detection-rules|EMEA": 38,
+   "sigma|APAC": 58,
+   "detection-rules|Americas": 48,
+   "detection-rules|APAC": 5,
+   "nuclei-templates|EMEA": 446,
+   "sigma|Americas": 123,
+   "nuclei-templates|Americas": 266,
+   "nuclei-templates|APAC": 431,
+   "security_content|Americas": 55,
+   "security_content|EMEA": 31,
+   "security_content|APAC": 14
+  },
+  "cross_project_edges": 289,
+  "total_edges": 33681,
+  "within_project_share": 0.9914
+ }
+}

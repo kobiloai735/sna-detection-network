@@ -1,0 +1,690 @@
+{
+ "nodes_full": {
+  "Americas": 960,
+  "EMEA": 1259,
+  "APAC": 841
+ },
+ "edges_full": {
+  "Americas-Americas": 3152,
+  "Americas-EMEA": 6610,
+  "Americas-APAC": 6833,
+  "EMEA-EMEA": 4333,
+  "EMEA-APAC": 7912,
+  "APAC-APAC": 4853
+ },
+ "nodes_giant": {
+  "Americas": 885,
+  "EMEA": 1165,
+  "APAC": 792
+ },
+ "edges_giant": {
+  "Americas-Americas": 3148,
+  "Americas-EMEA": 6608,
+  "Americas-APAC": 6833,
+  "EMEA-EMEA": 4328,
+  "EMEA-APAC": 7911,
+  "APAC-APAC": 4853
+ },
+ "basic": {
+  "directed": false,
+  "multigraph": false,
+  "weighted": true,
+  "n_full": 3060,
+  "m_full": 33693,
+  "n_components": 207,
+  "n_isolated": 194,
+  "giant_n": 2842,
+  "giant_m": 33681,
+  "giant_share": 0.9287581699346406,
+  "second_comp": 2,
+  "density": 0.008342950478082941,
+  "avg_degree": 23.70232230823364,
+  "median_degree": 5.0,
+  "max_degree": 640,
+  "diameter": 8,
+  "radius": 5,
+  "avg_clustering": 0.7266049839369384,
+  "transitivity": 0.5298636901719023,
+  "degree_assortativity": -0.20484541547054125,
+  "total_weight": 143914,
+  "multi_repo_people": 39,
+  "avg_path_length": 3.7237341719632178
+ },
+ "path_length_hist": {
+  "1": 67362,
+  "2": 1684330,
+  "3": 1424094,
+  "4": 2709372,
+  "5": 1638796,
+  "6": 525122,
+  "7": 24988,
+  "8": 58
+ },
+ "small_world": {
+  "L": 3.7237341719632178,
+  "C": 0.7266049839369384,
+  "L_er": 2.8190675818373814,
+  "C_er": 0.008470518189514395,
+  "L_cfg": 2.7444814182758823,
+  "C_cfg": 0.3754386424358819,
+  "sigma_er": 64.9404375164589,
+  "sigma_cfg": 1.4263990013552066,
+  "lnN_over_lnk": 2.512108623211926
+ },
+ "centrality_top": {
+  "degree_c": [
+   {
+    "label": "Dhiyaneshwaran",
+    "region": "APAC",
+    "repo": "nuclei-templates",
+    "degree_c": 0.2253,
+    "betweenness": 0.1261,
+    "closeness": 0.3359,
+    "eigenvector": 0.0,
+    "pagerank": 0.0542
+   },
+   {
+    "label": "Prince Chaddha",
+    "region": "APAC",
+    "repo": "nuclei-templates",
+    "degree_c": 0.2137,
+    "betweenness": 0.2295,
+    "closeness": 0.3806,
+    "eigenvector": 0.0,
+    "pagerank": 0.0571
+   },
+   {
+    "label": "Ritik Chaddha",
+    "region": "APAC",
+    "repo": "nuclei-templates",
+    "degree_c": 0.2098,
+    "betweenness": 0.1121,
+    "closeness": 0.3337,
+    "eigenvector": 0.0,
+    "pagerank": 0.0459
+   },
+   {
+    "label": "PrasadBoke",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.1932,
+    "betweenness": 0.0497,
+    "closeness": 0.3351,
+    "eigenvector": 0.0893,
+    "pagerank": 0.0156
+   },
+   {
+    "label": "v-sabiraj",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.1851,
+    "betweenness": 0.0344,
+    "closeness": 0.3348,
+    "eigenvector": 0.0894,
+    "pagerank": 0.0147
+   },
+   {
+    "label": "v-atulyadav",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.1647,
+    "betweenness": 0.0316,
+    "closeness": 0.3329,
+    "eigenvector": 0.0882,
+    "pagerank": 0.0087
+   },
+   {
+    "label": "sandeep",
+    "region": "APAC",
+    "repo": "nuclei-templates",
+    "degree_c": 0.1552,
+    "betweenness": 0.1287,
+    "closeness": 0.367,
+    "eigenvector": 0.0,
+    "pagerank": 0.0309
+   },
+   {
+    "label": "v-shukore",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.1447,
+    "betweenness": 0.023,
+    "closeness": 0.3281,
+    "eigenvector": 0.0863,
+    "pagerank": 0.0081
+   },
+   {
+    "label": "v-rusraut",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.1373,
+    "betweenness": 0.0136,
+    "closeness": 0.3278,
+    "eigenvector": 0.0865,
+    "pagerank": 0.0093
+   },
+   {
+    "label": "v-amolpatil",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.1355,
+    "betweenness": 0.0129,
+    "closeness": 0.329,
+    "eigenvector": 0.0857,
+    "pagerank": 0.0068
+   }
+  ],
+  "betweenness": [
+   {
+    "label": "Prince Chaddha",
+    "region": "APAC",
+    "repo": "nuclei-templates",
+    "degree_c": 0.2137,
+    "betweenness": 0.2295,
+    "closeness": 0.3806,
+    "eigenvector": 0.0,
+    "pagerank": 0.0571
+   },
+   {
+    "label": "Niels Hofmans",
+    "region": "EMEA",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.0028,
+    "betweenness": 0.1818,
+    "closeness": 0.3549,
+    "eigenvector": 0.0008,
+    "pagerank": 0.0001
+   },
+   {
+    "label": "sandeep",
+    "region": "APAC",
+    "repo": "nuclei-templates",
+    "degree_c": 0.1552,
+    "betweenness": 0.1287,
+    "closeness": 0.367,
+    "eigenvector": 0.0,
+    "pagerank": 0.0309
+   },
+   {
+    "label": "Dhiyaneshwaran",
+    "region": "APAC",
+    "repo": "nuclei-templates",
+    "degree_c": 0.2253,
+    "betweenness": 0.1261,
+    "closeness": 0.3359,
+    "eigenvector": 0.0,
+    "pagerank": 0.0542
+   },
+   {
+    "label": "Ritik Chaddha",
+    "region": "APAC",
+    "repo": "nuclei-templates",
+    "degree_c": 0.2098,
+    "betweenness": 0.1121,
+    "closeness": 0.3337,
+    "eigenvector": 0.0,
+    "pagerank": 0.0459
+   },
+   {
+    "label": "Nasreddine Bencherchali",
+    "region": "EMEA",
+    "repo": "sigma",
+    "degree_c": 0.1059,
+    "betweenness": 0.1071,
+    "closeness": 0.3694,
+    "eigenvector": 0.0002,
+    "pagerank": 0.0183
+   },
+   {
+    "label": "rahul0216",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.1059,
+    "betweenness": 0.0856,
+    "closeness": 0.3731,
+    "eigenvector": 0.0823,
+    "pagerank": 0.0042
+   },
+   {
+    "label": "shaivarth",
+    "region": "APAC",
+    "repo": "nuclei-templates",
+    "degree_c": 0.0127,
+    "betweenness": 0.0771,
+    "closeness": 0.3549,
+    "eigenvector": 0.0,
+    "pagerank": 0.0004
+   },
+   {
+    "label": "Ikko Eltociear Ashimine",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.0014,
+    "betweenness": 0.077,
+    "closeness": 0.3508,
+    "eigenvector": 0.0006,
+    "pagerank": 0.0001
+   },
+   {
+    "label": "DixitVedanshi",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.12,
+    "betweenness": 0.065,
+    "closeness": 0.3725,
+    "eigenvector": 0.0853,
+    "pagerank": 0.0045
+   }
+  ],
+  "closeness": [
+   {
+    "label": "Prince Chaddha",
+    "region": "APAC",
+    "repo": "nuclei-templates",
+    "degree_c": 0.2137,
+    "betweenness": 0.2295,
+    "closeness": 0.3806,
+    "eigenvector": 0.0,
+    "pagerank": 0.0571
+   },
+   {
+    "label": "rahul0216",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.1059,
+    "betweenness": 0.0856,
+    "closeness": 0.3731,
+    "eigenvector": 0.0823,
+    "pagerank": 0.0042
+   },
+   {
+    "label": "DixitVedanshi",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.12,
+    "betweenness": 0.065,
+    "closeness": 0.3725,
+    "eigenvector": 0.0853,
+    "pagerank": 0.0045
+   },
+   {
+    "label": "Nasreddine Bencherchali",
+    "region": "EMEA",
+    "repo": "sigma",
+    "degree_c": 0.1059,
+    "betweenness": 0.1071,
+    "closeness": 0.3694,
+    "eigenvector": 0.0002,
+    "pagerank": 0.0183
+   },
+   {
+    "label": "sandeep",
+    "region": "APAC",
+    "repo": "nuclei-templates",
+    "degree_c": 0.1552,
+    "betweenness": 0.1287,
+    "closeness": 0.367,
+    "eigenvector": 0.0,
+    "pagerank": 0.0309
+   },
+   {
+    "label": "Florian Roth",
+    "region": "EMEA",
+    "repo": "sigma",
+    "degree_c": 0.0676,
+    "betweenness": 0.0632,
+    "closeness": 0.3664,
+    "eigenvector": 0.0002,
+    "pagerank": 0.0089
+   },
+   {
+    "label": "frack113",
+    "region": "EMEA",
+    "repo": "sigma",
+    "degree_c": 0.0785,
+    "betweenness": 0.0581,
+    "closeness": 0.3659,
+    "eigenvector": 0.0003,
+    "pagerank": 0.0119
+   },
+   {
+    "label": "v-spadarthi",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.0644,
+    "betweenness": 0.0581,
+    "closeness": 0.3647,
+    "eigenvector": 0.036,
+    "pagerank": 0.0035
+   },
+   {
+    "label": "Ashwin Patil",
+    "region": "Americas",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.0451,
+    "betweenness": 0.0451,
+    "closeness": 0.3575,
+    "eigenvector": 0.0235,
+    "pagerank": 0.0018
+   },
+   {
+    "label": "frack113",
+    "region": "EMEA",
+    "repo": "sigma",
+    "degree_c": 0.0482,
+    "betweenness": 0.0227,
+    "closeness": 0.3553,
+    "eigenvector": 0.0001,
+    "pagerank": 0.0065
+   }
+  ],
+  "eigenvector": [
+   {
+    "label": "v-sabiraj",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.1851,
+    "betweenness": 0.0344,
+    "closeness": 0.3348,
+    "eigenvector": 0.0894,
+    "pagerank": 0.0147
+   },
+   {
+    "label": "PrasadBoke",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.1932,
+    "betweenness": 0.0497,
+    "closeness": 0.3351,
+    "eigenvector": 0.0893,
+    "pagerank": 0.0156
+   },
+   {
+    "label": "v-atulyadav",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.1647,
+    "betweenness": 0.0316,
+    "closeness": 0.3329,
+    "eigenvector": 0.0882,
+    "pagerank": 0.0087
+   },
+   {
+    "label": "v-rusraut",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.1373,
+    "betweenness": 0.0136,
+    "closeness": 0.3278,
+    "eigenvector": 0.0865,
+    "pagerank": 0.0093
+   },
+   {
+    "label": "v-shukore",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.1447,
+    "betweenness": 0.023,
+    "closeness": 0.3281,
+    "eigenvector": 0.0863,
+    "pagerank": 0.0081
+   },
+   {
+    "label": "v-amolpatil",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.1355,
+    "betweenness": 0.0129,
+    "closeness": 0.329,
+    "eigenvector": 0.0857,
+    "pagerank": 0.0068
+   },
+   {
+    "label": "DixitVedanshi",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.12,
+    "betweenness": 0.065,
+    "closeness": 0.3725,
+    "eigenvector": 0.0853,
+    "pagerank": 0.0045
+   },
+   {
+    "label": "Anki Narravula",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.1035,
+    "betweenness": 0.0069,
+    "closeness": 0.3254,
+    "eigenvector": 0.0837,
+    "pagerank": 0.0028
+   },
+   {
+    "label": "v-laanjana",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.1091,
+    "betweenness": 0.0079,
+    "closeness": 0.3255,
+    "eigenvector": 0.0833,
+    "pagerank": 0.0044
+   },
+   {
+    "label": "v-rucdu",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.114,
+    "betweenness": 0.0092,
+    "closeness": 0.3256,
+    "eigenvector": 0.0832,
+    "pagerank": 0.003
+   }
+  ],
+  "pagerank": [
+   {
+    "label": "Prince Chaddha",
+    "region": "APAC",
+    "repo": "nuclei-templates",
+    "degree_c": 0.2137,
+    "betweenness": 0.2295,
+    "closeness": 0.3806,
+    "eigenvector": 0.0,
+    "pagerank": 0.0571
+   },
+   {
+    "label": "Dhiyaneshwaran",
+    "region": "APAC",
+    "repo": "nuclei-templates",
+    "degree_c": 0.2253,
+    "betweenness": 0.1261,
+    "closeness": 0.3359,
+    "eigenvector": 0.0,
+    "pagerank": 0.0542
+   },
+   {
+    "label": "Ritik Chaddha",
+    "region": "APAC",
+    "repo": "nuclei-templates",
+    "degree_c": 0.2098,
+    "betweenness": 0.1121,
+    "closeness": 0.3337,
+    "eigenvector": 0.0,
+    "pagerank": 0.0459
+   },
+   {
+    "label": "sandeep",
+    "region": "APAC",
+    "repo": "nuclei-templates",
+    "degree_c": 0.1552,
+    "betweenness": 0.1287,
+    "closeness": 0.367,
+    "eigenvector": 0.0,
+    "pagerank": 0.0309
+   },
+   {
+    "label": "pussycat0x",
+    "region": "APAC",
+    "repo": "nuclei-templates",
+    "degree_c": 0.1063,
+    "betweenness": 0.0347,
+    "closeness": 0.3195,
+    "eigenvector": 0.0,
+    "pagerank": 0.0198
+   },
+   {
+    "label": "Nasreddine Bencherchali",
+    "region": "EMEA",
+    "repo": "sigma",
+    "degree_c": 0.1059,
+    "betweenness": 0.1071,
+    "closeness": 0.3694,
+    "eigenvector": 0.0002,
+    "pagerank": 0.0183
+   },
+   {
+    "label": "PrasadBoke",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.1932,
+    "betweenness": 0.0497,
+    "closeness": 0.3351,
+    "eigenvector": 0.0893,
+    "pagerank": 0.0156
+   },
+   {
+    "label": "v-sabiraj",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.1851,
+    "betweenness": 0.0344,
+    "closeness": 0.3348,
+    "eigenvector": 0.0894,
+    "pagerank": 0.0147
+   },
+   {
+    "label": "frack113",
+    "region": "EMEA",
+    "repo": "sigma",
+    "degree_c": 0.0785,
+    "betweenness": 0.0581,
+    "closeness": 0.3659,
+    "eigenvector": 0.0003,
+    "pagerank": 0.0119
+   },
+   {
+    "label": "v-rusraut",
+    "region": "APAC",
+    "repo": "Azure-Sentinel",
+    "degree_c": 0.1373,
+    "betweenness": 0.0136,
+    "closeness": 0.3278,
+    "eigenvector": 0.0865,
+    "pagerank": 0.0093
+   }
+  ]
+ },
+ "centrality_spearman": {
+  "degree_c": {
+   "degree_c": 1.0,
+   "betweenness": 0.763,
+   "closeness": 0.661,
+   "eigenvector": 0.635,
+   "pagerank": 0.865
+  },
+  "betweenness": {
+   "degree_c": 0.763,
+   "betweenness": 1.0,
+   "closeness": 0.547,
+   "eigenvector": 0.509,
+   "pagerank": 0.764
+  },
+  "closeness": {
+   "degree_c": 0.661,
+   "betweenness": 0.547,
+   "closeness": 1.0,
+   "eigenvector": 0.281,
+   "pagerank": 0.6
+  },
+  "eigenvector": {
+   "degree_c": 0.635,
+   "betweenness": 0.509,
+   "closeness": 0.281,
+   "eigenvector": 1.0,
+   "pagerank": 0.456
+  },
+  "pagerank": {
+   "degree_c": 0.865,
+   "betweenness": 0.764,
+   "closeness": 0.6,
+   "eigenvector": 0.456,
+   "pagerank": 1.0
+  }
+ },
+ "centrality_by_region_mean": {
+  "degree_c": {
+   "APAC": 0.01087,
+   "Americas": 0.00785,
+   "EMEA": 0.007
+  },
+  "betweenness": {
+   "APAC": 0.00189,
+   "Americas": 0.00047,
+   "EMEA": 0.0007
+  },
+  "closeness": {
+   "APAC": 0.27332,
+   "Americas": 0.26894,
+   "EMEA": 0.27078
+  },
+  "eigenvector": {
+   "APAC": 0.00666,
+   "Americas": 0.00591,
+   "EMEA": 0.005
+  },
+  "pagerank": {
+   "APAC": 0.00063,
+   "Americas": 0.00024,
+   "EMEA": 0.00024
+  },
+  "degree": {
+   "APAC": 30.87121,
+   "Americas": 22.30169,
+   "EMEA": 19.8927
+  }
+ },
+ "centrality_by_region_median_degree": {
+  "APAC": 4.0,
+  "Americas": 5.0,
+  "EMEA": 5.0
+ },
+ "top100_betweenness_region": {
+  "APAC": 48,
+  "EMEA": 27,
+  "Americas": 25
+ },
+ "top1pct_degree_region": {
+  "APAC": 22,
+  "EMEA": 3,
+  "Americas": 2
+ },
+ "max_core": 166,
+ "powerlaw": {
+  "alpha": 1.6827831384671503,
+  "xmin": 4,
+  "tail_n": 1672,
+  "pl_vs_lognormal_R": -5.412738708857609,
+  "pl_vs_lognormal_p": 6.206802903405076e-08,
+  "pl_vs_exp_R": 16.64703508293306,
+  "pl_vs_exp_p": 3.179701268133493e-62
+ },
+ "k_core_used": {
+  "k": 12,
+  "n": 709,
+  "m": 25647,
+  "regions": {
+   "APAC": 184,
+   "Americas": 247,
+   "EMEA": 278
+  }
+ }
+}

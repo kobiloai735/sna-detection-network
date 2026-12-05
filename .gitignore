@@ -1,0 +1,9 @@
+# downloaded source repositories (re-created by run_all.sh)
+repos/
+# raw commit log: ~200 MB and contains e-mail addresses (re-created by step 1)
+data/commits.jsonl
+# identity map: contains e-mail addresses (re-created by step 2)
+data/pid_map.json
+logs/
+__pycache__/
+.venv/

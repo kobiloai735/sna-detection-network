@@ -1,0 +1,159 @@
+{
+ "assortativity": {
+  "r_observed": 0.045327092805696155,
+  "null_global_mean": -0.0024264581283525454,
+  "null_global_sd": 0.00326895363690448,
+  "z_global": 14.608206857062891,
+  "p_global": 0.000999000999000999,
+  "null_repo_mean": 0.009773256624008173,
+  "null_repo_sd": 0.006336589084609712,
+  "z_repo": 5.6108792454352185,
+  "p_repo": 0.000999000999000999,
+  "networkx_check": 0.04532709280569608
+ },
+ "assortativity_per_repo": {
+  "Azure-Sentinel": {
+   "n": 1129,
+   "m": 25281,
+   "r": 0.02110084309309042
+  },
+  "detection-rules": {
+   "n": 91,
+   "m": 808,
+   "r": -0.003967107698337055
+  },
+  "nuclei-templates": {
+   "n": 1143,
+   "m": 4513,
+   "r": -0.08469322236212591
+  },
+  "security_content": {
+   "n": 100,
+   "m": 752,
+   "r": 0.016392162476979968
+  },
+  "sigma": {
+   "n": 379,
+   "m": 2038,
+   "r": -0.02973051033431873
+  }
+ },
+ "coleman": {
+  "Americas": {
+   "in_share": 0.31899478137508236,
+   "expected": 0.2929990202191146,
+   "coleman": 0.03676905959030549,
+   "EI": 0.36201043724983534,
+   "population_share": 0.3114004222378607
+  },
+  "EMEA": {
+   "in_share": 0.3735059331175836,
+   "expected": 0.3440366972477064,
+   "coleman": 0.044925128808623996,
+   "EI": 0.2529881337648328,
+   "population_share": 0.4099225897255454
+  },
+  "APAC": {
+   "in_share": 0.39697341513292433,
+   "expected": 0.3629642825331789,
+   "coleman": 0.05338653966685428,
+   "EI": 0.20605316973415133,
+   "population_share": 0.27867698803659396
+  }
+ },
+ "dcsbm_omega": {
+  "Americas": {
+   "Americas": 1.089,
+   "EMEA": 0.973,
+   "APAC": 0.954
+  },
+  "EMEA": {
+   "Americas": 0.973,
+   "EMEA": 1.086,
+   "APAC": 0.94
+  },
+  "APAC": {
+   "Americas": 0.954,
+   "EMEA": 0.94,
+   "APAC": 1.094
+  }
+ },
+ "sbm_p": {
+  "Americas": {
+   "Americas": 0.008047651916046731,
+   "EMEA": 0.006409155937052932,
+   "APAC": 0.009748616104548307
+  },
+  "EMEA": {
+   "Americas": 0.006409155937052932,
+   "EMEA": 0.00638319838355235,
+   "APAC": 0.008573936792820914
+  },
+  "APAC": {
+   "Americas": 0.009748616104548307,
+   "EMEA": 0.008573936792820914,
+   "APAC": 0.01549311062585399
+  }
+ },
+ "dcsbm_omega_within_repo": {
+  "Americas": {
+   "Americas": 1.005,
+   "EMEA": 0.972,
+   "APAC": 1.024
+  },
+  "EMEA": {
+   "Americas": 0.972,
+   "EMEA": 1.032,
+   "APAC": 0.99
+  },
+  "APAC": {
+   "Americas": 1.024,
+   "EMEA": 0.99,
+   "APAC": 0.992
+  }
+ },
+ "robustness": {
+  "after10_degree": 0.85890218156228,
+  "after10_betweenness": 0.85890218156228,
+  "after10_random": 0.9963406052076003,
+  "after30_degree": 0.7938071780436312,
+  "after30_betweenness": 0.7473610133708656,
+  "after60_betweenness": 0.3553835327234342,
+  "after60_degree": 0.766713581984518,
+  "after60_random": 0.9746833216045039,
+  "top10_btw_regions": {
+   "APAC": 8,
+   "EMEA": 2
+  },
+  "components_ge50_after10btw": [
+   2441
+  ]
+ },
+ "diffusion": {
+  "beta": 0.02,
+  "runs": 300,
+  "seeds": 5,
+  "reach": {
+   "Americas": {
+    "Americas": 0.223,
+    "EMEA": 0.2,
+    "APAC": 0.205
+   },
+   "EMEA": {
+    "Americas": 0.174,
+    "EMEA": 0.164,
+    "APAC": 0.164
+   },
+   "APAC": {
+    "Americas": 0.183,
+    "EMEA": 0.171,
+    "APAC": 0.183
+   }
+  },
+  "mean_steps": {
+   "Americas": 7.73,
+   "EMEA": 7.49,
+   "APAC": 7.34
+  }
+ }
+}
