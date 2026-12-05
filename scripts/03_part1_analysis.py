@@ -39,16 +39,21 @@ R["basic"] = dict(
     giant_share=H.number_of_nodes() / G.number_of_nodes(), second_comp=len(comps[1]),
     density=nx.density(H), avg_degree=2 * H.number_of_edges() / H.number_of_nodes(),
     median_degree=float(np.median([d for _, d in H.degree()])), max_degree=max(d for _, d in H.degree()),
-    diameter=nx.diameter(H), radius=nx.radius(H),
     avg_clustering=nx.average_clustering(H), transitivity=nx.transitivity(H),
     degree_assortativity=nx.degree_assortativity_coefficient(H),
     total_weight=int(sum(w for *_, w in H.edges(data="weight"))),
     multi_repo_people=sum(1 for n in H if int(H.nodes[n]["n_repos"]) > 1))
-R["basic"]["avg_path_length"] = nx.average_shortest_path_length(H)
-dist_hist = collections.Counter()
+# ONE all-pairs BFS pass gives eccentricity (diameter/radius), the distance histogram, the average
+# path length and closeness (same values as the separate networkx calls, ~5x less work)
+print("  all-pairs shortest paths (one pass over 2,842 sources)...", flush=True)
+dist_hist, ecc, closeness = collections.Counter(), {}, {}
 for s, d in nx.all_pairs_shortest_path_length(H):
-    dist_hist.update(d.values())
+    dist_hist.update(d.values()); ecc[s] = max(d.values())
+    closeness[s] = (len(d) - 1) / sum(d.values())          # = nx.closeness_centrality on a connected graph
 dist_hist.pop(0, None)
+R["basic"]["diameter"], R["basic"]["radius"] = max(ecc.values()), min(ecc.values())
+_n = H.number_of_nodes()
+R["basic"]["avg_path_length"] = sum(k * v for k, v in dist_hist.items()) / (_n * (_n - 1))
 R["path_length_hist"] = dict(sorted(dist_hist.items()))
 
 # ---------- 1f: small world: compare to ER G(n,m) and degree-preserving rewired graphs ----------
@@ -60,6 +65,7 @@ def L_C(g, k=400):
         d = nx.single_source_shortest_path_length(g, s); tot += sum(d.values()); cnt += len(d) - 1
     return tot / cnt, nx.average_clustering(g), nx.transitivity(g)
 n, m = H.number_of_nodes(), H.number_of_edges()
+print("  small world: 5 random G(n,m) + 5 degree-preserving graphs...", flush=True)
 er = [L_C(nx.gnm_random_graph(n, m, seed=s)) for s in range(5)]
 cfg = []
 for s in range(5):
@@ -78,8 +84,9 @@ cent["repo"] = [H.nodes[v]["main_repo"] for v in H]
 cent["degree"] = pd.Series(dict(H.degree()))
 cent["strength"] = pd.Series(dict(H.degree(weight="weight")))
 cent["degree_c"] = pd.Series(nx.degree_centrality(H))
+print("  betweenness (exact, Brandes)...", flush=True)
 cent["betweenness"] = pd.Series(nx.betweenness_centrality(H))
-cent["closeness"] = pd.Series(nx.closeness_centrality(H))
+cent["closeness"] = pd.Series(closeness)
 cent["eigenvector"] = pd.Series(nx.eigenvector_centrality_numpy(H))
 cent["pagerank"] = pd.Series(nx.pagerank(H, weight="weight"))
 cent["core"] = pd.Series(nx.core_number(H))

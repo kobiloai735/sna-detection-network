@@ -41,13 +41,13 @@
   "avg_degree": 23.70232230823364,
   "median_degree": 5.0,
   "max_degree": 640,
-  "diameter": 8,
-  "radius": 5,
   "avg_clustering": 0.7266049839369384,
   "transitivity": 0.5298636901719023,
   "degree_assortativity": -0.20484541547054125,
   "total_weight": 143914,
   "multi_repo_people": 39,
+  "diameter": 8,
+  "radius": 5,
   "avg_path_length": 3.7237341719632178
  },
  "path_length_hist": {
@@ -682,9 +682,9 @@
   "n": 709,
   "m": 25647,
   "regions": {
-   "APAC": 184,
    "Americas": 247,
-   "EMEA": 278
+   "EMEA": 278,
+   "APAC": 184
   }
  }
 }
