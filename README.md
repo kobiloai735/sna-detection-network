@@ -42,7 +42,9 @@ A collaboration network of open-source developers who write cybersecurity detect
 
 | Path | Content |
 | --- | --- |
-| `run_all.sh` | Runs everything end to end (download → analysis → check) |
+| `run_all.py` | Runs everything end to end (download → analysis → check); works on Windows, macOS and Linux |
+| `run_all.sh` | The same for bash (macOS / Linux) |
+| `INSTALL.md` | Step-by-step installation guide (Hebrew) |
 | `scripts/01_extract.py` | Extracts commits from the cloned repositories |
 | `scripts/02_build_graph.py` | Cleaning, identity merging, region colour, co-editing graph |
 | `scripts/03_part1_analysis.py` | Basic properties, small world, centrality, degree distribution |
@@ -58,20 +60,20 @@ A collaboration network of open-source developers who write cybersecurity detect
 
 ## How to reproduce
 
-Requirements: `git` and Python 3.10+.
+Requirements: `git` and Python 3.10+. Full step-by-step guide: [INSTALL.md](INSTALL.md).
 
 ```bash
 git clone https://github.com/kobiloai735/sna-detection-network
 cd sna-detection-network
-./run_all.sh
+python run_all.py        # Windows / macOS / Linux  (or ./run_all.sh on macOS / Linux)
 ```
 
 The script installs the Python packages, downloads the history of the five repositories (about 300 MB, no file contents), extracts the commits, and runs steps 2–7. It ends with `check_results.py`, which compares 24 numbers with the thesis. The run takes about 10–20 minutes, mostly the download and the permutation and diffusion simulations.
 
 **Two modes.** The history on GitHub keeps changing after the snapshot: branches are added and removed, so the same date window gives slightly different commits today (on 5 Dec 2026: 3,077 nodes instead of 3,060). Therefore:
 
-- `./run_all.sh` downloads and extracts everything, prints how today's extraction differs from the snapshot, and then analyses the frozen snapshot of 9 Nov 2026 (`data/commits_snapshot_2026-11-09.jsonl.gz`). Result: all 24 checks match the thesis.
-- `./run_all.sh --fresh` analyses the history as it is on GitHub today. The numbers will differ slightly from the thesis.
+- `python run_all.py` (or `./run_all.sh`) downloads and extracts everything, prints how today's extraction differs from the snapshot, and then analyses the frozen snapshot of 9 Nov 2026 (`data/commits_snapshot_2026-11-09.jsonl.gz`). Result: all 24 checks match the thesis.
+- `python run_all.py --fresh` analyses the history as it is on GitHub today. The numbers will differ slightly from the thesis.
 
 The window end can be changed with `SNA_UNTIL`, for example `SNA_UNTIL=2026-12-31T23:59:59Z ./run_all.sh --fresh`.
 
@@ -106,18 +108,20 @@ The window end can be changed with `SNA_UNTIL`, for example `SNA_UNTIL=2026-12-3
 
 ### איך מריצים
 
+מדריך התקנה מלא, צעד אחרי צעד: [INSTALL.md](INSTALL.md).
+
 ```bash
 git clone https://github.com/kobiloai735/sna-detection-network
 cd sna-detection-network
-./run_all.sh
+python run_all.py
 ```
 
 הסקריפט מתקין את החבילות, מוריד את ההיסטוריה של חמשת המאגרים (כ־300MB, בלי תוכן הקבצים), שולף את ה־commits ומריץ את שלבים 2 עד 7. בסוף הוא מריץ את `check_results.py`, שמשווה 24 מספרים מרכזיים למספרים בתזה. ההרצה לוקחת בערך 10 עד 20 דקות. בתיקייה `video/` יש סרטון של הרצה מלאה, מההורדה ועד התוצאות.
 
 **שני מצבי הרצה.** ההיסטוריה ב־GitHub ממשיכה להשתנות אחרי יום האיסוף (ענפים נוספים ונמחקים), ולכן אותו חלון תאריכים נותן היום commits מעט שונים (ב־5.12.2026: 3,077 צמתים במקום 3,060).
 
-- `./run_all.sh` מוריד ושולף הכול, מראה במה השליפה של היום שונה מתמונת המצב, ואז מנתח את תמונת המצב הקפואה מ־9.11.2026. התוצאה: כל 24 הבדיקות תואמות לתזה.
-- `./run_all.sh --fresh` מנתח את ההיסטוריה כפי שהיא היום. המספרים יהיו שונים מעט מהתזה.
+- `python run_all.py` מוריד ושולף הכול, מראה במה השליפה של היום שונה מתמונת המצב, ואז מנתח את תמונת המצב הקפואה מ־9.11.2026. התוצאה: כל 24 הבדיקות תואמות לתזה.
+- `python run_all.py --fresh` מנתח את ההיסטוריה כפי שהיא היום. המספרים יהיו שונים מעט מהתזה.
 
 ### מה יש בכל תיקייה
 
