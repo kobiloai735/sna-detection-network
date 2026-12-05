@@ -99,7 +99,12 @@ R["centrality_by_region_mean"] = cent.groupby("region")[M + ["degree"]].mean().r
 R["centrality_by_region_median_degree"] = cent.groupby("region")["degree"].median().to_dict()
 top100 = cent.sort_values("betweenness", ascending=False).head(100)
 R["top100_betweenness_region"] = top100["region"].value_counts().to_dict()
-R["top1pct_degree_region"] = cent.sort_values("degree", ascending=False).head(27)["region"].value_counts().to_dict()
+# top 1% by degree. Positions 27 and 28 are tied at degree 265 (Pete Bryan, Americas; Jayesh Prajapati,
+# APAC): ties are broken by betweenness, with a stable sort, so the result is the same on every platform.
+_top = cent.sort_values(["degree", "betweenness"], ascending=False, kind="mergesort")
+R["top1pct_degree_region"] = _top.head(27)["region"].value_counts().to_dict()
+R["top1pct_tie_at_cutoff"] = dict(degree=int(_top["degree"].iloc[26]), n_tied=int((cent["degree"] == _top["degree"].iloc[26]).sum()),
+                                  apac_if_tie_included=int((cent[cent["degree"] >= _top["degree"].iloc[26]]["region"] == "APAC").sum()))
 R["max_core"] = int(cent["core"].max())
 
 # ---------- 1h: degree distribution + power-law fit ----------

@@ -667,6 +667,11 @@
   "EMEA": 3,
   "Americas": 2
  },
+ "top1pct_tie_at_cutoff": {
+  "degree": 265,
+  "n_tied": 2,
+  "apac_if_tie_included": 23
+ },
  "max_core": 166,
  "powerlaw": {
   "alpha": 1.6827831384671503,
@@ -682,8 +687,8 @@
   "n": 709,
   "m": 25647,
   "regions": {
-   "Americas": 247,
    "EMEA": 278,
+   "Americas": 247,
    "APAC": 184
   }
  }
