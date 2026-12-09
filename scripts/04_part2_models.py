@@ -134,10 +134,13 @@ def cascade(seeds):
     a = np.array(sorted(active))
     return [np.mean(np.isin(np.where(reg == j)[0], a)) for j in range(k)], steps
 diff = np.zeros((k, k)); steps = np.zeros(k); RUNS = 300
+runs = {}  # per-run reach, kept for the equivalence test (scripts/08_equivalence.py)
 for i in range(k):
-    cand = np.where(reg == i)[0]
+    cand = np.where(reg == i)[0]; runs[REG[i]] = []
     for _ in range(RUNS):
         frac, st = cascade(rng.choice(cand, 5, replace=False)); diff[i] += frac; steps[i] += st
+        runs[REG[i]].append([float(x) for x in frac])
+json.dump(dict(regions=list(REG), beta=beta, seeds=5, runs=runs), open("data/diffusion_runs.json", "w"))
 diff /= RUNS; steps /= RUNS
 R["diffusion"] = dict(beta=beta, runs=RUNS, seeds=5, reach=pd.DataFrame(diff, index=REG, columns=REG)
                       .round(3).to_dict(), mean_steps=dict(zip(REG, steps.round(2))))

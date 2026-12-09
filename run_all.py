@@ -76,6 +76,10 @@ if args.start <= 5:
     run(PY, "scripts/04_part2_models.py", quiet=True)
     a = json.load(open("data/part2.json"))["assortativity"]
     print(f"  r = {a['r_observed']:.4f} (z = {a['z_global']:.1f})")
+    run(PY, "scripts/08_equivalence.py", quiet=True)
+    e = json.load(open("data/equivalence.json"))
+    print(f"  H4 equivalence (TOST, ±{e['margin']*100:.0f} pp): {'yes' if e['equivalent'] else 'no'}, "
+          f"largest p = {e['max_p']:.4f}, smallest margin {e['min_equivalence_margin']*100:.2f} pp")
 
 if args.start <= 6:
     step(6, "Extra analyses: data facts, per-region networks, case study")

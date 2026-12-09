@@ -49,6 +49,7 @@ A collaboration network of open-source developers who write cybersecurity detect
 | `scripts/02_build_graph.py` | Cleaning, identity merging, region colour, co-editing graph |
 | `scripts/03_part1_analysis.py` | Basic properties, small world, centrality, degree distribution |
 | `scripts/04_part2_models.py` | Assortativity, permutation tests, DC-SBM, robustness, diffusion |
+| `scripts/08_equivalence.py` | Equivalence test (TOST) for hypothesis 4: cascade reach by source region |
 | `scripts/05_feedback.py` | Data facts, per-region networks, maxima per measure, case study |
 | `scripts/06_poster.py` | Poster figures |
 | `scripts/07_course_extras.py` | Freeman centralization, G(n,p) comparison, strong/weak ties |
