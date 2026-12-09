@@ -35,6 +35,14 @@ def run(*cmd, quiet=False):
 
 os.makedirs("repos", exist_ok=True); os.makedirs("data", exist_ok=True); os.makedirs("fig", exist_ok=True)
 
+# Public copy: no frozen snapshot (it contains e-mail addresses). Re-run the analysis from the derived graph.
+DERIVED = not os.path.exists(SNAP) and not args.fresh
+if DERIVED:
+    print("No frozen snapshot found: re-running the analysis from the derived graph in data/ (steps 4-8).\n"
+          "Step 6 needs the raw commit log, which contains e-mail addresses; its committed results are kept.\n"
+          "Use --fresh to rebuild everything from today's GitHub history instead.")
+    args.start = max(args.start, 4)
+
 if args.start <= 0:
     step(0, "Installing Python requirements")
     run(PY, "-m", "pip", "install", "--quiet", "-r", "requirements.txt")
@@ -54,7 +62,8 @@ if args.start <= 2:
     step(2, f"Extracting commits (2021-01-01 .. {os.environ.get('SNA_UNTIL', '2026-11-09T21:00:00Z')})")
     clones = sorted(os.path.join("repos", d) for d in os.listdir("repos") if d.endswith(".git"))
     run(PY, "scripts/01_extract.py", *clones)
-    run(PY, "scripts/compare_snapshot.py", os.path.join("data", "commits.jsonl"), SNAP)
+    if os.path.exists(SNAP):
+        run(PY, "scripts/compare_snapshot.py", os.path.join("data", "commits.jsonl"), SNAP)
     if not args.fresh:
         print("  -> analysing the frozen thesis snapshot (use --fresh to analyse today's data)")
         with gzip.open(SNAP, "rb") as src, open(os.path.join("data", "commits.jsonl"), "wb") as dst:
@@ -81,9 +90,11 @@ if args.start <= 5:
     print(f"  H4 equivalence (TOST, ±{e['margin']*100:.0f} pp): {'yes' if e['equivalent'] else 'no'}, "
           f"largest p = {e['max_p']:.4f}, smallest margin {e['min_equivalence_margin']*100:.2f} pp")
 
-if args.start <= 6:
+if args.start <= 6 and not DERIVED:
     step(6, "Extra analyses: data facts, per-region networks, case study")
     run(PY, "scripts/05_feedback.py", quiet=True)
+elif DERIVED:
+    step(6, "Extra analyses: skipped (needs the raw commit log); using data/feedback.json")
 
 if args.start <= 7:
     step(7, "Course extras: centralization, G(n,p), strong/weak ties; poster figures")
