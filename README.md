@@ -34,7 +34,7 @@ A collaboration network of open-source developers who write cybersecurity detect
 | H1 geographic homophily | r = 0.045 (z = 14.6), but within each project DC-SBM ω = 0.97–1.03 → **rejected** |
 | H2 stratification | APAC = 27.9% of developers but 22 of the top 27 by degree (p = 1.1×10⁻⁸) → supported |
 | H3 fragility | removing 10 brokers leaves 85.9% vs 99.6% for 10 random; collapse to 35.5% at the 55th broker → supported |
-| H4 diffusion | Independent Cascade reach almost identical from every source region → supported |
+| H4 diffusion | Independent Cascade reach equivalent across source regions: largest gap 2.3 pp, TOST within ±5 pp in all 9 comparisons (p ≤ 0.004) → supported |
 
 **In one sentence:** remote work has removed the effect of distance on the choice of collaborators, but not the stratification at the core of the network.
 
